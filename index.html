@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valentine's Day</title>
+    <style>
+      * {
+        margin: 3px 3px 3px 3px;
+        padding: 0;
+      }
+      .box1 {
+        height: 100px;
+        border: 1px solid red;
+        background-color: #fff;
+        color: red;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 90px;
+      }
+      .video {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      button {
+        width: 100px;
+        height: 50px;
+        border-radius: 10px;
+        background-color: rgb(206, 92, 255);
+        color: #fff;
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box1">
+      <h1>Happy Valentine's Day</h1>
+    </div>
+    <div class="video">
+      <video id="autoplay" width="320" height="240" controls>
+        <source src="snaptik_7605442280018758920_v3.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="button">
+      <button id="play">play</button>
+      <button id="stop">stop</button>
+    </div>
+  </body>
+  <script>
+    const video = document.getElementById("autoplay");
+    const play = document.getElementById("play");
+    const stopplay = document.getElementById("stop");
+    play.addEventListener("click", () => {
+      video.play();
+    });
+    stopplay.addEventListener("click", () => {
+      video.pause();
+    });
+  </script>
+</html>
